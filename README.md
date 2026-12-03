@@ -28,7 +28,7 @@ Si le menu ne s’affiche pas entièrement, réglez la **taille du HUD sur 1**.
 - `CFW/` et `HEN/` : module SPRX, EBOOT et ressources du menu.
 - `Stuffs/` : ciels personnalisés et DLC pour les skins, capes et autres éléments inclus.
 - `Minecraft Game/` : fichiers PKG fournis dans le pack.
-- `Oasis SPRX V4.rar` : archive du pack.
+- [Oasis SPRX.zip](https://github.com/INF3CONxR7/Oasis-V4-Minecraft-PS3/releases/latest) : archive complète disponible en release.
 
 ## Crédits
 

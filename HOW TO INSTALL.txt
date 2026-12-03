@@ -1,0 +1,9 @@
+For CFW: place the Oasis Folder in > /dev_hdd0/tmp/ and remplace the EBOOT.BIN
+
+for HEN place the the Oasis Folder & ucv3.sprx in > /dev_hdd0/tmp/ and remplace the EBOOT.BIN
+
+remember to use only the default (original) NPUB game version of Minecraft with the language set to english united state on your PS3.
+
+if you don't see the full menu, change your hud size to 1.
+
+Made by aMsk.
